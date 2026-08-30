@@ -1,0 +1,4 @@
+interface:
+  display_name: "Made-in-China Listing Copywriter"
+  short_description: "Create product titles, selling points, FAQs, and introductions"
+  default_prompt: "Use $mic-listing-copywriter with my product images, product name, specification-table image, and target country or regional market to create a complete listing copy package."
